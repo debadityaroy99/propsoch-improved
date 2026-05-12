@@ -149,41 +149,4 @@ public/
 └── images/               # WebP-optimised images go here
 ```
 
----
 
-## Screenshots
-
-> Add before/after screenshots of:
-> - Mobile hero (375px)
-> - Desktop full page
-> - Lighthouse audit comparison (before vs after)
-
----
-
-## Deployment
-
-1. Push to a public GitHub repo named `propsoch-improved`
-2. Go to [vercel.com](https://vercel.com) → New Project → Import repo
-3. Vercel auto-detects Next.js — click **Deploy**
-4. Copy the live URL and update the top of this README
-
----
-
-## Checklist
-
-- [x] Lighthouse scores documented (Part 1)
-- [x] 5 UX/UI issues identified with specific fixes
-- [x] Hero section fully redesigned
-- [x] 2 additional sections (HowItWorks + Testimonials)
-- [x] Features section as extra section
-- [x] Responsive at 375px, 768px, 1280px
-- [x] `next/font` used (Playfair Display + DM Sans)
-- [x] Semantic HTML (`<header>`, `<main>`, `<section>`, `<nav>`, `<footer>`)
-- [x] All buttons have `aria-label`
-- [x] Heading hierarchy: h1 → h2 → h3
-- [x] Colour contrast ≥ 4.5:1
-- [x] Keyboard navigable
-- [x] TypeScript — no errors
-- [ ] WebP images added to `public/images/`
-- [ ] Deployed to Vercel
-- [ ] README screenshots added
